@@ -1,0 +1,16 @@
+{
+  "name": "Knäppa kulan",
+  "short_name": "Knäppa kulan",
+  "description": "Spänn gummibandet och släpp — knuffa ut glaskulorna ur den kritade ringen. Klassisk kul-lek (spela kula) för barn 4–7 år, svensk röst, inget att förlora.",
+  "lang": "sv",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#8ab56a",
+  "theme_color": "#8ab56a",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

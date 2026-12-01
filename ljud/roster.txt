@@ -1,0 +1,21 @@
+# Knäppa kulan — meningarna appen säger. En mening per rad, exakt som i app.js.
+Spänn och släpp!
+Nu ligger ringen längre bort!
+Fler kulor i ringen!
+Sista rundan — alla åtta kulorna!
+Dra kulan bakåt och släpp!
+Nästan! Spänn lite mer.
+Nästan! Dra bakåt, bort från ringen.
+Oj! Den rullade förbi ringen.
+Din kula ligger kvar i ringen!
+Ett!
+Två!
+Tre!
+Fyra!
+Fem!
+Sex!
+Sju!
+Åtta!
+Alla kulorna är ute ur ringen! Bra!
+Alla kulorna är ute igen! Bra!
+Bra jobbat! Nu får du knäppa hur många kulor du vill!

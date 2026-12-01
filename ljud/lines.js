@@ -1,0 +1,22 @@
+window.__ROST = {
+ "Spänn och släpp!": "knappakulan-01",
+ "Nu ligger ringen längre bort!": "knappakulan-02",
+ "Fler kulor i ringen!": "knappakulan-03",
+ "Sista rundan — alla åtta kulorna!": "knappakulan-04",
+ "Dra kulan bakåt och släpp!": "knappakulan-05",
+ "Nästan! Spänn lite mer.": "knappakulan-06",
+ "Nästan! Dra bakåt, bort från ringen.": "knappakulan-07",
+ "Oj! Den rullade förbi ringen.": "knappakulan-08",
+ "Din kula ligger kvar i ringen!": "knappakulan-09",
+ "Ett!": "knappakulan-10",
+ "Två!": "knappakulan-11",
+ "Tre!": "knappakulan-12",
+ "Fyra!": "knappakulan-13",
+ "Fem!": "knappakulan-14",
+ "Sex!": "knappakulan-15",
+ "Sju!": "knappakulan-16",
+ "Åtta!": "knappakulan-17",
+ "Alla kulorna är ute ur ringen! Bra!": "knappakulan-18",
+ "Alla kulorna är ute igen! Bra!": "knappakulan-19",
+ "Bra jobbat! Nu får du knäppa hur många kulor du vill!": "knappakulan-20"
+};
