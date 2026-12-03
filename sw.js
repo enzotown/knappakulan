@@ -1,7 +1,7 @@
 /* Knäppa kulan — offline efter första besöket. */
-const CACHE = 'kotten-knappakulan-v2';
+const CACHE = 'kotten-knappakulan-v3';
 const ASSETS = [
-  "index.html", "app.js", "kotten.js", "sma-ljud.js", "larare.html",
+  "index.html", "app.js", "kotten.js", "kotten/hej-utan.svg", "sma-ljud.js", "larare.html",
   "manifest.webmanifest", "icon-180.png",
   "ljud/lines.js", "ljud/rosten.js"
 ].concat(Array.from({ length: 20 }, (_, i) => 'ljud/knappakulan-' + String(i + 1).padStart(2, '0') + '.mp3'));
