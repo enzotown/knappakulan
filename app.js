@@ -135,7 +135,9 @@ function layout() {
   LAY.speaker.x = 88 + LAY.speaker.r + 6;
   LAY.stars = { x: W - 16, y: topPad * 0.45, r: Math.max(8, Math.min(14, Math.min(W, H) * 0.019)) };
   const r = Math.max(34, Math.min(W, H) * 0.072);
-  LAY.btn = { x: W * 0.5, y: H - botPad - r - 14, r: r };
+  const fsI = Math.max(19, Math.min(W, H) * 0.050);   // startskärmens textstorlek (som i drawIntro)
+  /* "Börja"-lappen under knappen ska få plats på skärmen */
+  LAY.btn = { x: W * 0.5, y: Math.min(H - botPad - r - 14, H - 8 - fsI * 1.05 - r * 1.02), r: r };
 
   /* intro-skärmen: en liten ring på sin egen hage */
   LAY.iR = Math.max(60, Math.min(W * 0.26, (field.h * 0.58) * 0.30));
@@ -478,6 +480,8 @@ function update(dt) {
   G.confetti.forEach(function (c) {
     c.vy += 60 * dt; c.x += c.vx * dt; c.y += c.vy * dt; c.rot += c.vr * dt;
     if (c.y > H + 20) { c.y = -20; c.x = W * (0.1 + Math.random() * 0.8); c.vy = 60 + Math.random() * 90; }
+    /* Skolappars Kotten-knapp sitter i hörnet uppe till vänster: konfettin faller förbi det */
+    if (c.y < 92 && c.x < 92) { c.x = 92; c.vx = Math.abs(c.vx); }
   });
 
   if (G.fas === 'rull') stegSkott(dt);
