@@ -12,6 +12,10 @@
 'use strict';
 
 const cv = document.getElementById('c');
+// Skolappar's snippet (class mode): a round is one ring (four, each further away – the levels);
+// round_done sends the share of the round's shots that knocked a marble out
+const report = (name, value) => window.skolappar?.event(name, value);
+let rondSkott = 0;
 const ctx = cv.getContext('2d');
 const DPR = Math.min(window.devicePixelRatio || 1, 2);
 let W = 0, H = 0, LAY = {};
@@ -224,6 +228,9 @@ function nyRunda(idx) {
               'Fler kulor i ringen!', 'Sista rundan — alla åtta kulorna!'][idx];
   meddela(ms, 4);
   say(ms);
+  rondSkott = 0;
+  report('level', idx + 1);
+  report('round_start');
 }
 
 function startGame() {
@@ -280,6 +287,7 @@ function skjut() {
   G.skott.vx = ux * l * STRETCH * KD;
   G.skott.vy = uy * l * STRETCH * KD;
   G.fas = 'rull';
+  if (G.mode === 'spel') rondSkott++;
   G.rullT = 0;
   G.uteNu = 0;
   G.spann = 0;
@@ -336,6 +344,7 @@ function dom() {
     return;
   }
   G.miss++;
+  if (G.mode === 'spel') report('hint');
   if (G.miss >= 2) G.hint = true;
   if (G.felRiktning) {
     meddela('Nästan! Dra bakåt, bort från ringen.', 3);
@@ -379,6 +388,7 @@ function rundaKlar() {
     return;
   }
   G.stars = Math.min(RUNDOR, G.stars + 1);
+  report('round_done', rondSkott ? Math.round(100 * Math.max(0, rondSkott - G.miss) / rondSkott) : 100);
   meddela('Alla kulorna är ute ur ringen! Bra!', 3);
   say('Alla kulorna är ute ur ringen! Bra!');
   schedule(function () {
@@ -502,6 +512,7 @@ function update(dt) {
     G.vanta += dt;
     if (G.vanta > VANTAT && !G.hint) {
       G.hint = true;
+      if (G.mode === 'spel') report('hint');
       meddela('Dra bakåt — bort från ringen!', 3);
       say('Dra kulan bakåt och släpp!', true);
     }
