@@ -1,5 +1,34 @@
 # Knäppa kulan
 
+Knäppa kulan is a learning app for children on [Skolappar](https://www.skolappar.org).
+
+## Play it
+
+**https://knappakulan.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
+In the catalogue: https://www.skolappar.org/app/knappakulan
+
+> Håll kulan, dra bakåt så att gummibandet spänns och släpp — bandet slungar kulan mot den kritade ringen. Kulorna som far ut är vunna, och rösten räknar dem ett, två, tre …
+
+## About Skolappar
+
+[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
+children, made by parents who build apps for their own children with their AI agents. The apps are open
+source: free to play, free to share and free to build on.
+
+## Build your own
+
+Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
+build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+
+Publish the app wherever you like:
+
+- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
+  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
+  pictures in Skolappar's style and AI of its own.
+- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+
+## About this app
+
 En klassisk kul-lek (»spela kula« / kul i ring) för barn 4–7 år. Kulorna ligger
 i en kritad ring på grusplanen. Barnet håller på sin egen kula, drar **bakåt**
 så att gummibandet spänns och släpper: bandet slungar kulan mot ringen, och de
@@ -86,3 +115,7 @@ marken); Institutet för språk och folkminnen, *I minnet är leken livet*
 Innehållet är AI-skrivet när spelet byggdes och ligger färdigt i appen. Inget skickas
 till någon AI när barnet spelar, inget barns data lämnar enheten, och barnet kan inte få
 ett oväntat svar. Inga konton, ingen reklam, ingen tidspress, inga förlusttillstånd.
+
+## License
+
+MIT – free to use, share and change. See [LICENSE](LICENSE).
